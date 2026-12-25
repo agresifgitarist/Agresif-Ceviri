@@ -1,0 +1,189 @@
+{
+ "bicim": 1,
+ "launcherSurum": "2.1",
+ "launcher": {
+  "ad": "AgresifCeviri.exe",
+  "dosya": "launcher/AgresifCeviri-2.1.exe",
+  "boyut": 206848,
+  "sha256": "9013605B2685023E6979770E5ACA902C364B251807CBA2A49EBBC5D53ED0D2D1"
+ },
+ "oyunlar": [
+  {
+   "id": "condemned",
+   "ad": "Condemned: Criminal Origins",
+   "platform": "PC, Steam sürümü",
+   "renk": "#C3D98B",
+   "surum": "1.2",
+   "resim": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720/header.jpg",
+   "kapak": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720/library_hero.jpg",
+   "kapakDuzen": [
+    625,
+    0,
+    1020,
+    620,
+    0,
+    60,
+    620
+   ],
+   "ozet": "Menüler ve altyazılar Türkçe. FPS düzeltmesi, 10 dakikada bir otomatik kayıt ve intro atlama da var.",
+   "yenilik": "Kurulum paketi küçüldü. El işareti yerine etkileşim tuşu görünüyor.",
+   "tur": "steam",
+   "steamKlasor": "Condemned Criminal Origins",
+   "oyunExe": "Condemned.exe",
+   "surec": "Condemned",
+   "denet": [
+    "Condemned.exe",
+    "default.archcfg",
+    "Game\\CondemnedL.Arch00"
+   ],
+   "isaret": "{oyun}\\TurkceYama\\database_string\\DARK.Strdb00p",
+   "kurulu": {
+    "parcalar": [
+     {
+      "yol": "{oyun}\\Condemned.exe"
+     },
+     {
+      "yol": "{oyun}\\Game\\GameClient.dll"
+     },
+     {
+      "yol": "{oyun}\\TurkceYama\\database_string\\DARK.Strdb00p"
+     },
+     {
+      "yol": "{oyun}\\TurkceYama\\global\\ui\\Hud\\hud_activate_icon.dds"
+     },
+     {
+      "yol": "{oyun}\\default.archcfg"
+     }
+    ],
+    "sha256": "70E8739DC72AB364686E909932C58376001C741F13EF0169736E232BA8ED8575"
+   },
+   "kur": "/kur \"{oyun}\" \"{log}\"",
+   "hataDosyasi": "{log}",
+   "kaldirExe": "{oyun}\\Kaldir.bat",
+   "kaldir": "/sessiz",
+   "oyna": "steam://rungameid/4720",
+   "kaldirNotu": "Oyun dosyaları özgün hâline döner. Kayıtlarına dokunulmaz.",
+   "ekler": [],
+   "dosya": "condemned/condemned-1.2.exe",
+   "boyut": 227840,
+   "sha256": "0AA3B08D50FE3204C8E15DFA9697E6087A8E99E9EABA80DD22AB7C47A5E58BFF",
+   "exe": "Condemned_Turkce_Yama.exe"
+  },
+  {
+   "id": "black",
+   "ad": "Black",
+   "platform": "PlayStation 2, PCSX2 ile",
+   "renk": "#F0B64A",
+   "surum": "1.5",
+   "resim": "https://store-images.s-microsoft.com/image/apps.21784.70793574977529715.aaba2fdf-8d2c-448d-839d-dc168291069b.ca0e24e6-75f7-4a4c-aef7-7a3b630241e2?q=90&w=640&h=360",
+   "kapak": "https://store-images.s-microsoft.com/image/apps.21784.70793574977529715.aaba2fdf-8d2c-448d-839d-dc168291069b.ca0e24e6-75f7-4a4c-aef7-7a3b630241e2",
+   "kapakDuzen": [
+    367,
+    0,
+    1290,
+    619,
+    300,
+    40,
+    620
+   ],
+   "ozet": "Menüler, görevler ve ara sahne altyazıları Türkçe. Klavye ve fareyle oynanır.",
+   "yenilik": "Fare, PCSX2'nin resmî bağlantısıyla (PINE) aktarılıyor.",
+   "tur": "pcsx2",
+   "surec": "pcsx2-qt",
+   "isoBoy": 3919609856,
+   "ozgun": {
+    "parcalar": [
+     {
+      "yol": "{iso}",
+      "yer": 3892572160,
+      "boy": 74432
+     },
+     {
+      "yol": "{iso}",
+      "yer": 3892647936,
+      "boy": 41984
+     },
+     {
+      "yol": "{iso}",
+      "yer": 3893954560,
+      "boy": 54710
+     },
+     {
+      "yol": "{iso}",
+      "yer": 3892275200,
+      "boy": 98432
+     },
+     {
+      "yol": "{iso}",
+      "yer": 3897489408,
+      "boy": 720064
+     },
+     {
+      "yol": "{iso}",
+      "yer": 3892690944,
+      "boy": 1261896
+     }
+    ],
+    "sha256": "A09CC06AAEC064B3C9E60E13BFC436FAD8FB725EF1451EDE87FB18F92082C9EB"
+   },
+   "kurulumKaydi": "{veri}\\BlackTR\\kurulum.txt",
+   "isaret": "{turkceiso}",
+   "kurulu": {
+    "parcalar": [
+     {
+      "yol": "{turkceiso}",
+      "yer": 3892572160,
+      "boy": 74688
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 3892647936,
+      "boy": 42240
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 3898736640,
+      "boy": 59060
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 3892275200,
+      "boy": 98432
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 3897489408,
+      "boy": 720064
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 3892690944,
+      "boy": 1261896
+     }
+    ],
+    "sha256": "01F9FD94F8C81CFFF3FEB8FD9FB6B334AB4351E840B13814339544AD97E067E5"
+   },
+   "yazilan": 3919609856,
+   "kur": "/kur \"{pcsx2}\" \"{iso}\"",
+   "hataDosyasi": "{gecici}\\BlackTR_hata.txt",
+   "kaldirExe": "{paket}",
+   "kaldir": "/geri \"{pcsx2}\"",
+   "oyna": "/oyna",
+   "ayarlar": "",
+   "yolDosyasi": "BlackTR_ayar.ini",
+   "kaldirNotu": "Türkçe ISO kopyası silinir, PCSX2'deki Black ayarları eski hâline döner. Özgün ISO'ya ve kayıtlarına dokunulmaz.",
+   "ekler": [
+    {
+     "ad": "BlackTR.dat",
+     "dosya": "black/black-1.5.dat",
+     "boyut": 7604806,
+     "sha256": "2F5681A19416233DE945CB1727015A49D3472BDF027D01C709B5BA373AF6E99A"
+    }
+   ],
+   "dosya": "black/black-1.5.exe",
+   "boyut": 116224,
+   "sha256": "8B70C38587AD5B2F29BE4BFFC700D3A6B92A7C05B5CF121C756B6AAC47105D71",
+   "exe": "BlackTR.exe"
+  }
+ ]
+}
