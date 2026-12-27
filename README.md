@@ -14,13 +14,14 @@ Oyunlar için gönüllü Türkçe yamalar ve hepsini tek yerden kuran launcher.
 |---|---|---|---|
 | **Condemned: Criminal Origins** | PC, Steam sürümü | 1.2 | Menüler ve altyazılar Türkçe. FPS düzeltmesi, 10 dakikada bir otomatik kayıt ve intro atlama da var. |
 | **Black** | PlayStation 2, PCSX2 ile | 1.5 | Menüler, görevler ve ara sahne altyazıları Türkçe. Klavye ve fareyle oynanır. |
+| **Silent Hill Origins** | PlayStation 2, PCSX2 ile | 1.0 | Menüler, altyazılar, notlar ve haritalar Türkçe. İlk ekranda Türk bayrağını seç. |
 
 ## Bilmen gerekenler
 
 - **Kendi oyunun gerekir.** Burada oyun, ISO ya da BIOS dosyası yoktur ve paylaşılmaz. Paketlerde yalnızca çeviriler ve özgün dosyalardan farklar bulunur; gerisi senin oyunundan okunur.
-- **Condemned** için Steam sürümü, **Black** için Amerika (SLUS-21376) ISO'su ve PCSX2 gerekir.
+- **Condemned** için Steam sürümü, **Black** için Amerika (SLUS-21376) ISO'su ve PCSX2, **Silent Hill Origins** için Amerika (SLUS-21731) ISO'su ve PCSX2 gerekir.
 - **Windows uyarısı:** Program imzasız olduğu için SmartScreen ilk açılışta uyarabilir. Dosyayı yalnızca buradan indir.
-- Launcher yama listesini buradan, kapak görsellerini Steam ve Xbox sunucularından alır. Başka bir yere veri göndermez.
+- Launcher yama listesini buradan, kapak görsellerini Steam, Xbox ve Konami sunucularından alır. Başka bir yere veri göndermez.
 
 | Dosya | SHA-256 |
 |---|---|
@@ -28,4 +29,4 @@ Oyunlar için gönüllü Türkçe yamalar ve hepsini tek yerden kuran launcher.
 
 ## Yasal
 
-Bu bir hayran çalışmasıdır; ticari değildir ve oyunların yapımcılarıyla bir bağı yoktur. Condemned: Criminal Origins SEGA ve Monolith Productions'a, Black Electronic Arts ve Criterion Games'e aittir. Bütün hakları sahiplerinindir. Hak sahibiyseniz ve bir içeriğin kaldırılmasını istiyorsanız bu depoda bir "Issue" açmanız yeterlidir.
+Bu bir hayran çalışmasıdır; ticari değildir ve oyunların yapımcılarıyla bir bağı yoktur. Condemned: Criminal Origins SEGA ve Monolith Productions'a, Black Electronic Arts ve Criterion Games'e, Silent Hill Origins Konami'ye aittir. Bütün hakları sahiplerinindir. Hak sahibiyseniz ve bir içeriğin kaldırılmasını istiyorsanız bu depoda bir "Issue" açmanız yeterlidir.
