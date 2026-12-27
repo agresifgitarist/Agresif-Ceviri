@@ -184,6 +184,101 @@
    "boyut": 116224,
    "sha256": "8B70C38587AD5B2F29BE4BFFC700D3A6B92A7C05B5CF121C756B6AAC47105D71",
    "exe": "BlackTR.exe"
+  },
+  {
+   "id": "silenthillorigins",
+   "ad": "Silent Hill Origins",
+   "platform": "PlayStation 2, PCSX2 ile",
+   "renk": "#D9785F",
+   "surum": "1.0",
+   "resim": "https://www.konami.com/products_master/eu_publish/sho/eu/en/images/75_sho_gamemain.jpg",
+   "kapak": "https://www.konami.com/products_master/eu_publish/sho/eu/en/images/75_sho_gamemain.jpg",
+   "kapakDuzen": [
+    20,
+    0,
+    552,
+    334,
+    60,
+    480,
+    980
+   ],
+   "ozet": "Menüler, altyazılar, notlar ve haritalar Türkçe. İlk ekranda Türk bayrağını seç.",
+   "yenilik": "İlk sürüm.",
+   "tur": "pcsx2",
+   "surec": "pcsx2-qt",
+   "isoBoy": 3074785280,
+   "ozgun": {
+    "parcalar": [
+     {
+      "yol": "{iso}",
+      "yer": 7008256,
+      "boy": 23796
+     },
+     {
+      "yol": "{iso}",
+      "yer": 960512,
+      "boy": 23796
+     },
+     {
+      "yol": "{iso}",
+      "yer": 1961144320,
+      "boy": 23796
+     },
+     {
+      "yol": "{iso}",
+      "yer": 2014052352,
+      "boy": 23796
+     },
+     {
+      "yol": "{iso}",
+      "yer": 2147076096,
+      "boy": 23796
+     }
+    ],
+    "sha256": "D264200DB73FAABFAD1157A245B1C8D98CF007DC800FA2D4B258033805363FC8"
+   },
+   "kurulumKaydi": "{veri}\\SHOTR\\kurulum.txt",
+   "isaret": "{turkceiso}",
+   "kurulu": {
+    "parcalar": [
+     {
+      "yol": "{turkceiso}",
+      "yer": 6871040,
+      "boy": 4096
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2061596672,
+      "boy": 65536
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 1966206976,
+      "boy": 65536
+     }
+    ],
+    "sha256": "DC1A56FE33D4D19C39E987797A2A726505D2952DCF7999F7BB53BE4B2A46CDEB"
+   },
+   "yazilan": 3074785280,
+   "kur": "/kur \"{pcsx2}\" \"{iso}\"",
+   "hataDosyasi": "{gecici}\\SHOTR_hata.txt",
+   "kaldirExe": "{paket}",
+   "kaldir": "/geri \"{pcsx2}\"",
+   "oyna": "/oyna",
+   "yolDosyasi": "SHOTR_ayar.ini",
+   "kaldirNotu": "Türkçe ISO kopyası silinir. Özgün ISO'ya, PCSX2 ayarlarına ve kayıtlarına dokunulmaz.",
+   "ekler": [
+    {
+     "ad": "SHOTR.dat",
+     "dosya": "silenthillorigins/silenthillorigins-1.0.dat",
+     "boyut": 5519291,
+     "sha256": "FEB910EA3920A57206E50B69FC5B50F78EA5C3F570647FE43592204304278D19"
+    }
+   ],
+   "dosya": "silenthillorigins/silenthillorigins-1.0.exe",
+   "boyut": 113664,
+   "sha256": "64620B1C75BEECC257EF9CE4960B782317D3020FC4A68FF7F627D6314E32D282",
+   "exe": "SHOTR.exe"
   }
  ]
 }
