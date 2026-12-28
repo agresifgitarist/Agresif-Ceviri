@@ -1,11 +1,11 @@
 {
  "bicim": 1,
- "launcherSurum": "2.1",
+ "launcherSurum": "2.4",
  "launcher": {
   "ad": "AgresifCeviri.exe",
-  "dosya": "launcher/AgresifCeviri-2.1.exe",
-  "boyut": 206848,
-  "sha256": "9013605B2685023E6979770E5ACA902C364B251807CBA2A49EBBC5D53ED0D2D1"
+  "dosya": "launcher/AgresifCeviri-2.4.exe",
+  "boyut": 226304,
+  "sha256": "BCB28AF7EF2678943035C0A47DFABB9AD0ACD07CAB94BF632DE8D36BF8D87109"
  },
  "oyunlar": [
   {
@@ -15,15 +15,37 @@
    "renk": "#C3D98B",
    "surum": "1.2",
    "resim": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720/header.jpg",
-   "kapak": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720/library_hero.jpg",
+   "kapak": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720/library_hero_2x.jpg",
+   "logo": "https://cdn.cloudflare.steamstatic.com/steam/apps/4720/logo_2x.png",
    "kapakDuzen": [
-    625,
+    1250,
     0,
-    1020,
-    620,
+    2040,
+    1240,
     0,
     60,
     620
+   ],
+   "kapakYer": [
+    0.784,
+    -980,
+    0,
+    0,
+    300,
+    700
+   ],
+   "efektYer": [
+    900,
+    300
+   ],
+   "ibare": "ibare/condemned-1.png",
+   "efekt": "fener",
+   "ozellikler": [
+    "Menüler, altyazılar ve raporlar",
+    "FPS düşüşü düzeltmesi",
+    "10 dakikada bir otomatik kayıt",
+    "E ile intro atlama",
+    "Etkileşimde basılacak tuş görünür"
    ],
    "ozet": "Menüler ve altyazılar Türkçe. FPS düzeltmesi, 10 dakikada bir otomatik kayıt ve intro atlama da var.",
    "yenilik": "Kurulum paketi küçüldü. El işareti yerine etkileşim tuşu görünüyor.",
@@ -86,6 +108,32 @@
     40,
     620
    ],
+   "kapakYer": [
+    0.66,
+    380,
+    0,
+    150,
+    380,
+    440
+   ],
+   "efektYer": [
+    735,
+    330
+   ],
+   "ibare": "ibare/black-1.png",
+   "ibareYer": [
+    1096,
+    576,
+    482
+   ],
+   "kapaktaAd": true,
+   "efekt": "kivilcim",
+   "ozellikler": [
+    "Menüler ve görevler",
+    "Ara sahne altyazıları",
+    "Klavye ve fareyle oynama"
+   ],
+   "baslamadan": "Oynarken BlackTR penceresi açık kalmalı, fareyi oyuna o aktarır.",
    "ozet": "Menüler, görevler ve ara sahne altyazıları Türkçe. Klavye ve fareyle oynanır.",
    "yenilik": "Fare, PCSX2'nin resmî bağlantısıyla (PINE) aktarılıyor.",
    "tur": "pcsx2",
@@ -192,15 +240,15 @@
    "renk": "#D9785F",
    "surum": "1.0",
    "resim": "https://www.konami.com/products_master/eu_publish/sho/eu/en/images/75_sho_gamemain.jpg",
-   "kapak": "https://www.konami.com/products_master/eu_publish/sho/eu/en/images/75_sho_gamemain.jpg",
+   "kapak": "https://images.launchbox-app.com//0983b3a4-d7d1-4b92-b093-506f3ced5858.jpg",
    "kapakDuzen": [
-    20,
+    76,
     0,
-    552,
-    334,
-    60,
-    480,
-    980
+    1924,
+    1169,
+    0,
+    0,
+    300
    ],
    "ozet": "Menüler, altyazılar, notlar ve haritalar Türkçe. İlk ekranda Türk bayrağını seç.",
    "yenilik": "İlk sürüm.",
@@ -278,7 +326,29 @@
    "dosya": "silenthillorigins/silenthillorigins-1.0.exe",
    "boyut": 113664,
    "sha256": "64620B1C75BEECC257EF9CE4960B782317D3020FC4A68FF7F627D6314E32D282",
-   "exe": "SHOTR.exe"
+   "exe": "SHOTR.exe",
+   "efekt": "sis",
+   "ozellikler": [
+    "Menüler ve altyazılar",
+    "Notlar ve bulmacalar",
+    "Haritalar"
+   ],
+   "baslamadan": "Oyunun ilk ekranında Türk bayrağını seç.",
+   "kapakYer": [
+    0.69,
+    331,
+    0,
+    130,
+    331,
+    420
+   ],
+   "ibare": "ibare/silenthillorigins-1.png",
+   "ibareYer": [
+    908,
+    634,
+    500
+   ],
+   "kapaktaAd": true
   }
  ]
 }
