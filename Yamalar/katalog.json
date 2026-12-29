@@ -1,11 +1,11 @@
 {
  "bicim": 1,
- "launcherSurum": "2.4",
+ "launcherSurum": "2.5",
  "launcher": {
   "ad": "AgresifCeviri.exe",
-  "dosya": "launcher/AgresifCeviri-2.4.exe",
-  "boyut": 226304,
-  "sha256": "BCB28AF7EF2678943035C0A47DFABB9AD0ACD07CAB94BF632DE8D36BF8D87109"
+  "dosya": "launcher/AgresifCeviri-2.5.exe",
+  "boyut": 232960,
+  "sha256": "227C9943D96DF7D36E8923098AC6C47F0CE0F2B45A62DAAC2989AE494091ED2B"
  },
  "oyunlar": [
   {
@@ -90,6 +90,101 @@
    "boyut": 227840,
    "sha256": "0AA3B08D50FE3204C8E15DFA9697E6087A8E99E9EABA80DD22AB7C47A5E58BFF",
    "exe": "Condemned_Turkce_Yama.exe"
+  },
+  {
+   "id": "swat4",
+   "ad": "SWAT 4 Gold Edition",
+   "platform": "PC, GOG sürümü",
+   "renk": "#6E9BFF",
+   "surum": "1.0",
+   "resim": "https://images.gog-statics.com/8aedca783fb59e220e652474143af83b4eb537bb0f77da5a8de8c5d52285db90_product_630.png",
+   "kapak": "https://images.gog-statics.com/8aedca783fb59e220e652474143af83b4eb537bb0f77da5a8de8c5d52285db90.png",
+   "kapakDuzen": [
+    100,
+    0,
+    1500,
+    740,
+    200,
+    60,
+    620
+   ],
+   "kapakYer": [
+    0.95,
+    390,
+    0,
+    230,
+    400,
+    800
+   ],
+   "efektYer": [
+    1140,
+    330
+   ],
+   "ibare": "ibare/swat4-1.png",
+   "ibareYer": [
+    890,
+    512,
+    500
+   ],
+   "kapaktaAd": true,
+   "efekt": "siren",
+   "ozellikler": [
+    "Ana oyun ve Stetchkov Syndicate",
+    "Altyazılar, brifingler, emir menüsü",
+    "1920x1080 ve geniş ekran desteği"
+   ],
+   "ozet": "Ana oyunun ve The Stetchkov Syndicate eklentisinin menüleri, brifingleri, emirleri ve altyazıları Türkçe. 1920x1080 çözünürlük de eklenir.",
+   "yenilik": "İlk sürüm.",
+   "tur": "gog",
+   "gogId": "1409964317",
+   "steamKlasor": "SWAT 4",
+   "oyunExe": "Content\\System\\Swat4.exe",
+   "surec": "Swat4|Swat4X",
+   "denet": [
+    "Content\\System\\Swat4.exe",
+    "ContentExpansion\\System\\Swat4X.exe",
+    "Content\\Textures\\SwatFonts.utx"
+   ],
+   "isaret": "{oyun}\\TurkceYama\\surum.txt",
+   "kurulu": {
+    "parcalar": [
+     {
+      "yol": "{oyun}\\Content\\Textures\\SwatFonts.utx"
+     },
+     {
+      "yol": "{oyun}\\Content\\System\\transient.int"
+     },
+     {
+      "yol": "{oyun}\\Content\\System\\SoundEffectsConfig.int"
+     },
+     {
+      "yol": "{oyun}\\Content\\System\\SwatGui.int"
+     },
+     {
+      "yol": "{oyun}\\ContentExpansion\\System\\transient.int"
+     },
+     {
+      "yol": "{oyun}\\ContentExpansion\\System\\SoundEffectsConfig.int"
+     },
+     {
+      "yol": "{oyun}\\ContentExpansion\\System\\SwatGUI.int"
+     }
+    ],
+    "sha256": "0F0991D633922F82A7FAEB8085081A89A1B21012BBD719F2DE16414BA63A4EDD"
+   },
+   "kur": "/kur \"{oyun}\" \"{log}\"",
+   "hataDosyasi": "{log}",
+   "kaldirExe": "{paket}",
+   "kaldir": "/kaldir \"{oyun}\" \"{log}\"",
+   "oyna": "{oyun}\\Content\\System\\Swat4.exe",
+   "ayarlar": "{oyun}\\ContentExpansion\\System\\Swat4X.exe",
+   "ayarlarYazi": "Eklentiyi oyna",
+   "kaldirNotu": "Oyun dosyaları özgün hâline döner. Kariyerine ve ayarlarına dokunulmaz.",
+   "ekler": [],
+   "dosya": "swat4/swat4-1.0.exe",
+   "boyut": 572416,
+   "sha256": "ECA2E925841F9F456DB51C482EFC4A0D0D7CEE49B37DB277A67CE994C3A6B2DD",
+   "exe": "SWAT4_Turkce_Yama.exe"
   },
   {
    "id": "black",
