@@ -23,18 +23,19 @@ Oyunlar için gönüllü Türkçe yamalar ve hepsini tek yerden kuran launcher.
 |---|---|---|---|
 | **Black** | PlayStation 2, PCSX2 ile | 1.5 | Menüler, görevler ve ara sahne altyazıları Türkçe. Klavye ve fareyle oynanır. |
 | **Silent Hill Origins** | PlayStation 2, PCSX2 ile | 1.0 | Menüler, altyazılar, notlar ve haritalar Türkçe. İlk ekranda Türk bayrağını seç. |
+| **Resident Evil Code: Veronica X** | PlayStation 2, PCSX2 ile | 1.0 | Menüler, eşyalar, notlar, haritalar ve ara sahne altyazıları Türkçe. Özel isimler ve oyunun kendi terimleri olduğu gibi duruyor. |
 
 ## Bilmen gerekenler
 
 - **Kendi oyunun gerekir.** Burada oyun, ISO ya da BIOS dosyası yoktur ve paylaşılmaz. Paketlerde yalnızca çeviriler ve özgün dosyalardan farklar bulunur; gerisi senin oyunundan okunur.
-- **Condemned** için Steam sürümü, **SWAT 4** için GOG'daki Gold Edition, **Black** için Amerika (SLUS-21376) ISO'su ve PCSX2, **Silent Hill Origins** için Amerika (SLUS-21731) ISO'su ve PCSX2 gerekir.
+- **Condemned** için Steam sürümü, **SWAT 4** için GOG'daki Gold Edition, **Black** için Amerika (SLUS-21376) ISO'su ve PCSX2, **Silent Hill Origins** için Amerika (SLUS-21731) ISO'su ve PCSX2, **Resident Evil Code: Veronica X** için Amerika (SLUS-20184) ISO'su ve PCSX2 gerekir.
 - **Windows uyarısı:** Program imzasız olduğu için SmartScreen ilk açılışta uyarabilir. Dosyayı yalnızca buradan indir.
 - Launcher yama listesini buradan, kapak görsellerini Steam, GOG, Xbox, Konami ve LaunchBox sunucularından alır. Başka bir yere veri göndermez.
 
 | Dosya | SHA-256 |
 |---|---|
-| `AgresifCeviri.zip` | `47D7225BC9D41F1F173DF2C4D071D723007A131F84B430DE5438ABB3E1DDC786` |
+| `AgresifCeviri.zip` | `3A9792611CEA896902F73B17D3697DEE43CE3B4AE39F5DB4C3B7D85030C1F061` |
 
 ## Yasal
 
-Bu bir hayran çalışmasıdır; ticari değildir ve oyunların yapımcılarıyla bir bağı yoktur. Condemned: Criminal Origins SEGA ve Monolith Productions'a, SWAT 4 Activision ve Irrational Games'e, Black Electronic Arts ve Criterion Games'e, Silent Hill Origins Konami'ye aittir. Bütün hakları sahiplerinindir. Hak sahibiyseniz ve bir içeriğin kaldırılmasını istiyorsanız bu depoda bir "Issue" açmanız yeterlidir.
+Bu bir hayran çalışmasıdır; ticari değildir ve oyunların yapımcılarıyla bir bağı yoktur. Condemned: Criminal Origins SEGA ve Monolith Productions'a, SWAT 4 Activision ve Irrational Games'e, Black Electronic Arts ve Criterion Games'e, Silent Hill Origins Konami'ye, Resident Evil Code: Veronica X Capcom'a aittir. Bütün hakları sahiplerinindir. Hak sahibiyseniz ve bir içeriğin kaldırılmasını istiyorsanız bu depoda bir "Issue" açmanız yeterlidir.
