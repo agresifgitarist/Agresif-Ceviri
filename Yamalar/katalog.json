@@ -1,11 +1,11 @@
 {
  "bicim": 1,
- "launcherSurum": "2.6",
+ "launcherSurum": "2.7",
  "launcher": {
   "ad": "AgresifCeviri.exe",
-  "dosya": "launcher/AgresifCeviri-2.6.exe",
-  "boyut": 159232,
-  "sha256": "A8C609C38B3A5A84AC0B801EEAE949661D64BDE2E78D77D3D2EE949D97058519"
+  "dosya": "launcher/AgresifCeviri-2.7.exe",
+  "boyut": 232960,
+  "sha256": "B746060BF124A94EF5087AB54F72623954D128C877ED2F33066EE8C8D580F39E"
  },
  "oyunlar": [
   {
