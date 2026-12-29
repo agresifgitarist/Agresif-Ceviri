@@ -33,7 +33,7 @@ Oyunlar için gönüllü Türkçe yamalar ve hepsini tek yerden kuran launcher.
 
 | Dosya | SHA-256 |
 |---|---|
-| `AgresifCeviri.zip` | `C89988EFBE5F60A9A5EEB1C5626E8124AFEE2F474AA762FFAD958794A16A5A7B` |
+| `AgresifCeviri.zip` | `47D7225BC9D41F1F173DF2C4D071D723007A131F84B430DE5438ABB3E1DDC786` |
 
 ## Yasal
 
