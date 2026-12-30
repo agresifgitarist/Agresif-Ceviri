@@ -451,7 +451,7 @@
    "kisaAd": "Resident Evil\nCode: Veronica X",
    "platform": "PlayStation 2, PCSX2 ile",
    "renk": "#D8434A",
-   "surum": "1.0",
+   "surum": "1.1",
    "resim": "https://images.launchbox-app.com/6dbc7bc4-be7b-4bb3-b846-e7037219f8a5.jpg",
    "kapak": "https://images.launchbox-app.com/6dbc7bc4-be7b-4bb3-b846-e7037219f8a5.jpg",
    "logo": "https://images.launchbox-app.com/417b02fd-65f4-45b2-85e8-95b953adace2.png",
@@ -481,10 +481,10 @@
    "ozellikler": [
     "Menüler, eşyalar ve notlar",
     "Ara sahne altyazıları",
-    "Haritalar ve bilgisayar ekranları"
+    "Sol çubukla 2D kontrol"
    ],
    "ozet": "Menüler, eşyalar, notlar, haritalar ve ara sahne altyazıları Türkçe. Özel isimler ve oyunun kendi terimleri olduğu gibi duruyor.",
-   "yenilik": "İlk sürüm.",
+   "yenilik": "Eşya alırken oyunun donması düzeldi. Sol çubukla kameraya göre yürüme (2D kontrol) eklendi, yön tuşları eskisi gibi.",
    "tur": "pcsx2",
    "surec": "pcsx2-qt",
    "isoBoy": 1883996160,
@@ -558,7 +558,7 @@
       "boy": 65536
      }
     ],
-    "sha256": "F8A318552BF38C74FF252CD45F9C25EDD9EC5B18375723A3498D4DA1EF1D6771"
+    "sha256": "777E541EFADE2343AB2CA37A48E3F7FCFDC91C9A06A892A32326492334F46955"
    },
    "yazilan": 1883996160,
    "kur": "/kur \"{pcsx2}\" \"{iso}\"",
@@ -571,14 +571,14 @@
    "ekler": [
     {
      "ad": "RECVXTR.dat",
-     "dosya": "codeveronica/codeveronica-1.0.dat",
-     "boyut": 221073,
-     "sha256": "DDFD581CF86DFF58B80F2B2CA6A6F8C66197AF97CEA7B0A1143C13DB8E6AEF93"
+     "dosya": "codeveronica/codeveronica-1.1.dat",
+     "boyut": 221377,
+     "sha256": "216341EE7F8BA55A0A8BB7884B6B840362C628214D31CA3BE9640F324E64C214"
     }
    ],
-   "dosya": "codeveronica/codeveronica-1.0.exe",
+   "dosya": "codeveronica/codeveronica-1.1.exe",
    "boyut": 105984,
-   "sha256": "8B8C6F4F7A75E21A86C8387D02898DB331B2A8C9A0C22E75FCBCA9A0A225D371",
+   "sha256": "F8354F09BD81A5B60DC69B367A2C48784D066EBA1187DF2D83A9480D5BAF63C8",
    "exe": "RECVXTR.exe"
   }
  ]
