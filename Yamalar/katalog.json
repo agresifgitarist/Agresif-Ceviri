@@ -1,11 +1,11 @@
 {
  "bicim": 1,
- "launcherSurum": "3.0",
+ "launcherSurum": "3.1",
  "launcher": {
   "ad": "AgresifCeviri.exe",
-  "dosya": "launcher/AgresifCeviri-3.0.exe",
-  "boyut": 236544,
-  "sha256": "D2AE42B047299E6951975EDAB7959DAE6FB4CA8D4BE489E46B31971A646B1B73"
+  "dosya": "launcher/AgresifCeviri-3.1.exe",
+  "boyut": 239616,
+  "sha256": "D29771EE7FE3E115A2654466071033FD2D518AE07AF95437548E7B7FB4D2D72A"
  },
  "oyunlar": [
   {
@@ -600,6 +600,152 @@
    "boyut": 105984,
    "sha256": "62D3FA990533A8A275E118475EA0EFE8916C5F9B230887CAB9451817F2C2997C",
    "exe": "RECVXTR.exe"
+  },
+  {
+   "id": "scarface",
+   "ad": "Scarface: The World Is Yours",
+   "kisaAd": "Scarface\nThe World Is Yours",
+   "platform": "PlayStation 2, PCSX2 ile",
+   "renk": "#E5333B",
+   "surum": "1.0",
+   "resim": "https://images.launchbox-app.com/2079fe49-adb5-4646-8c83-1cdc46063c49.jpg",
+   "kapak": "https://images.launchbox-app.com/2079fe49-adb5-4646-8c83-1cdc46063c49.jpg",
+   "logo": "https://images.launchbox-app.com/177aba9d-5e32-41c1-b28f-b23558d6c97b.png",
+   "kapakDuzen": [
+    1500,
+    0,
+    3000,
+    2160,
+    0,
+    60,
+    620
+   ],
+   "kapakYer": [
+    0.45,
+    300,
+    0,
+    110,
+    300,
+    420
+   ],
+   "efektYer": [
+    1240,
+    300
+   ],
+   "ibare": "ibare/scarface-1.png",
+   "efekt": "para",
+   "ozellikler": [
+    "Menüler, görevler ve ipuçları",
+    "Hikâye ve sokak altyazıları",
+    "Altyazılar açık başlar"
+   ],
+   "ozet": "Menüler, görevler, ipuçları, hikâye altyazıları, Tony'nin ve sokaktaki insanların lafları Türkçe. Sesler özgün.",
+   "yenilik": "İlk sürüm.",
+   "tur": "pcsx2",
+   "surec": "pcsx2-qt",
+   "isoBoy": 3791028224,
+   "ozgun": {
+    "parcalar": [
+     {
+      "yol": "{iso}",
+      "yer": 581632,
+      "boy": 16384
+     },
+     {
+      "yol": "{iso}",
+      "yer": 1676298240,
+      "boy": 16384
+     },
+     {
+      "yol": "{iso}",
+      "yer": 8163328,
+      "boy": 16384
+     },
+     {
+      "yol": "{iso}",
+      "yer": 2847305728,
+      "boy": 16384
+     },
+     {
+      "yol": "{iso}",
+      "yer": 3272501248,
+      "boy": 16384
+     }
+    ],
+    "sha256": "D7CD1D01017AE4CF125B98D33DE5F94C0528FD6495822E6FED10E2E8B187354D"
+   },
+   "kurulumKaydi": "{veri}\\SCARFACETR\\kurulum.txt",
+   "isaret": "{turkceiso}",
+   "kurulu": {
+    "parcalar": [
+     {
+      "yol": "{turkceiso}",
+      "yer": 581632,
+      "boy": 512
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2784223232,
+      "boy": 62747
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2846576640,
+      "boy": 10011
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2846547968,
+      "boy": 24029
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2846593024,
+      "boy": 26809
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2847305728,
+      "boy": 50580
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 8163388,
+      "boy": 48492
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2569992252,
+      "boy": 67872
+     },
+     {
+      "yol": "{turkceiso}",
+      "yer": 2303871036,
+      "boy": 6672
+     }
+    ],
+    "sha256": "DA0010FF808F60FA5851E7439083F0B27639C1219F2510C2DF510C48944B54B1"
+   },
+   "yazilan": 3791028224,
+   "kur": "/kur \"{pcsx2}\" \"{iso}\"",
+   "hataDosyasi": "{gecici}\\SCARFACETR_hata.txt",
+   "kaldirExe": "{paket}",
+   "kaldir": "/geri \"{pcsx2}\"",
+   "oyna": "/oyna",
+   "yolDosyasi": "SCARFACETR_ayar.ini",
+   "kaldirNotu": "Türkçe ISO kopyası silinir. Özgün ISO'ya, PCSX2 ayarlarına ve kayıtlarına dokunulmaz.",
+   "ekler": [
+    {
+     "ad": "SCARFACETR.dat",
+     "dosya": "scarface/scarface-1.0.dat",
+     "boyut": 1131247,
+     "sha256": "17DD7AD253CEB02A8869D726135EC9AF560FD821131ED9C7BAB51E74F3E4C2BC"
+    }
+   ],
+   "dosya": "scarface/scarface-1.0.exe",
+   "boyut": 100864,
+   "sha256": "0FF8FFFEA4F9C9D2530E36603ED6FFDEB3E816E74E08BD47C316491884A732AE",
+   "exe": "SCARFACETR.exe"
   }
  ]
 }
