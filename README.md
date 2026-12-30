@@ -23,7 +23,7 @@ Oyunlar için gönüllü Türkçe yamalar ve hepsini tek yerden kuran launcher.
 |---|---|---|---|
 | **Black** | PlayStation 2, PCSX2 ile | 1.5 | Menüler, görevler ve ara sahne altyazıları Türkçe. Klavye ve fareyle oynanır. |
 | **Silent Hill Origins** | PlayStation 2, PCSX2 ile | 1.0 | Menüler, altyazılar, notlar ve haritalar Türkçe. İlk ekranda Türk bayrağını seç. |
-| **Resident Evil Code: Veronica X** | PlayStation 2, PCSX2 ile | 1.1 | Menüler, eşyalar, notlar, haritalar ve ara sahne altyazıları Türkçe. Özel isimler ve oyunun kendi terimleri olduğu gibi duruyor. |
+| **Resident Evil Code: Veronica X** | PlayStation 2, PCSX2 ile | 1.2 | Menüler, eşyalar, notlar, haritalar ve ara sahne altyazıları Türkçe. Özel isimler ve oyunun kendi terimleri olduğu gibi duruyor. |
 
 ## Bilmen gerekenler
 
@@ -34,7 +34,7 @@ Oyunlar için gönüllü Türkçe yamalar ve hepsini tek yerden kuran launcher.
 
 | Dosya | SHA-256 |
 |---|---|
-| `AgresifCeviri.zip` | `726CC528BC13AC3D2DF2C879E1B5F81F764124A6D717E74DB6CB27A811740C64` |
+| `AgresifCeviri.zip` | `98AE95E2EC09CAFBC3935322C6D64CC47EF6E99D2BBC8639B04E1686C935C3EB` |
 
 ## Yasal
 
